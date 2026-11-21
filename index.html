@@ -570,7 +570,7 @@
 
 <script>
   // Cambia PUBLISHED a true cuando la app esté en Google Play; antes, los botones dicen «Muy pronto» y llevan a los planes.
-  const PUBLISHED = false;
+  const PUBLISHED = true;
   const PLAY_URL = "https://play.google.com/store/apps/details?id=com.cotizador.app";
   if (PUBLISHED) {
     document.querySelectorAll(".play-link").forEach(a => { a.href = PLAY_URL; a.target = "_blank"; a.rel = "noopener"; });
