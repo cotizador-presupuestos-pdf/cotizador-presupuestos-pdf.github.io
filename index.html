@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cotizador — Cotiza, cobra y organiza tus trabajos</title>
-<meta name="description" content="App para Android para oficios: cotizaciones en PDF ilimitadas y gratis, sin anuncios y sin internet. Cotizador Pro con firmas, cobros, costos y equipo en un solo pago.">
+<meta name="description" content="Cotiza en PDF desde tu Android. Prueba Pro ilimitado durante 14 días; después, 3 cotizaciones gratis cada mes. Pro con un único pago permanente. Sin anuncios ni mensualidades.">
 <meta property="og:title" content="Cotizador — Cotiza, cobra y organiza tus trabajos">
-<meta property="og:description" content="Cotizaciones ilimitadas gratis, sin anuncios y sin internet. Pro en un solo pago.">
+<meta property="og:description" content="14 días de prueba Pro ilimitada. Después, 3 cotizaciones gratis cada mes. Cotizaciones ilimitadas y todas las funciones con Pro: un único pago permanente, sin anuncios ni mensualidades.">
 <meta property="og:image" content="logo.png">
 <link rel="icon" href="logo.png">
 <style>
@@ -75,6 +75,7 @@
     display: inline-block; font-size: 13px; font-weight: 600; color: var(--accent);
     background: var(--accent-soft); padding: 5px 12px; border-radius: 999px; margin-bottom: 18px;
   }
+  .pill.quota { font-size: clamp(18px, 2.5vw, 22px); color: var(--text); border: 1px solid var(--accent); border-radius: 12px; padding: 10px 14px; }
   .hero h1 { font-size: clamp(34px, 5.5vw, 54px); letter-spacing: -.02em; }
   .hero h1 em { font-style: normal; color: var(--accent); }
   .hero p { color: var(--muted); font-size: 18px; margin: 18px 0 28px; max-width: 520px; }
@@ -236,6 +237,11 @@
   footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 
   /* ---------- Responsivo ---------- */
+  @media (min-width: 641px) and (max-width: 1020px) {
+    header.top .wrap { flex-wrap: wrap; height: auto; min-height: 64px; padding-block: 12px; gap: 12px; }
+    header nav { order: 1; flex-basis: 100%; flex-wrap: wrap; justify-content: center; gap: 10px 18px; }
+    header .play { margin-left: auto; }
+  }
   @media (max-width: 900px) {
     .hero .wrap, .split { grid-template-columns: 1fr; }
     .hero { text-align: center; }
@@ -289,7 +295,7 @@
     <nav>
       <a href="#funciones">Funciones</a>
       <a href="#seguridad">Seguridad</a>
-      <a href="#precio">Precio</a>
+      <a href="#precio">Gratis y Pro</a>
       <a href="#tutoriales">Tutoriales</a>
       <a href="#proximamente">Próximamente</a>
       <a href="#preguntas">Preguntas</a>
@@ -306,9 +312,9 @@
 <section class="hero">
   <div class="wrap">
     <div>
-      <span class="pill">App para Android · Cotizaciones ilimitadas gratis</span>
+      <span class="pill quota">3 cotizaciones gratis cada mes</span>
       <h1>Cotiza, cobra y organiza tus trabajos <em>desde tu celular</em></h1>
-      <p>Haz cotizaciones profesionales en PDF en minutos, lleva el control de anticipos y saldos, y organiza tu agenda y a tu equipo. Todo en una app que funciona sin internet.</p>
+      <p>Haz cotizaciones profesionales en PDF y envíalas por WhatsApp desde tu Android, incluso sin internet. <strong>Prueba Pro ilimitado durante 14 días.</strong> Después, sigue con 3 cotizaciones gratis cada mes o desbloquea Pro con un único pago permanente.</p>
       <div class="cta">
         <a class="play play-link" href="#precio">
           <svg><use href="#i-play"/></svg>
@@ -362,7 +368,7 @@
     <p class="lead">Pensada para contratistas, técnicos y oficios: desde la primera cotización hasta el último cobro.</p>
     <div class="features">
       <div class="feat"><div class="ico"><svg><use href="#i-quote"/></svg></div>
-        <h3>Cotizaciones en PDF</h3><p>Ilimitadas y gratis, con tu logo. Secciones, vigencia y envío por WhatsApp o correo. Con Pro, hasta tres opciones de precio.</p></div>
+        <h3>Cotizaciones en PDF</h3><p>3 cotizaciones gratis cada mes, con tu logo. Secciones, vigencia y envío por WhatsApp o correo. Con Pro, cotizaciones ilimitadas y hasta tres opciones de precio.</p></div>
       <div class="feat"><div class="ico"><svg><use href="#i-calc"/></svg></div>
         <h3>Catálogo y calculadoras</h3><p>Conceptos listos para usar y cálculo de metros cuadrados. Con Pro, paquetes por oficio y calculadoras de pintura y recubrimiento.</p></div>
       <div class="feat"><div class="ico"><svg><use href="#i-sign"/></svg></div>
@@ -415,14 +421,14 @@
 <!-- Precio -->
 <section id="precio" class="alt">
   <div class="wrap">
-    <h2>Gratis para siempre. Pro, un solo pago.</h2>
-    <p class="lead">Sin anuncios y sin mensualidades. Prueba todo Pro 14 días al instalar.</p>
+    <h2>Gratis cada mes. Pro para siempre.</h2>
+    <p class="lead">Al instalar, disfruta de 14 días de prueba Pro con cotizaciones ilimitadas y todas las funcionalidades. Sin anuncios ni mensualidades.</p>
     <div class="plans">
       <div class="price free">
         <div class="big">Gratis</div>
-        <p style="color:var(--muted);margin:10px 0 0">Para siempre, sin tarjeta.</p>
+        <p style="color:var(--muted);margin:10px 0 0">Después de la prueba, sin tarjeta. Cotizaciones en PDF con tu logo.</p>
         <ul>
-          <li><svg><use href="#i-check"/></svg>Cotizaciones ilimitadas en PDF con tu logo</li>
+          <li><svg><use href="#i-check"/></svg><strong>3 cotizaciones gratis cada mes</strong></li>
           <li><svg><use href="#i-check"/></svg>Catálogo con conceptos listos y calculadora de m²</li>
           <li><svg><use href="#i-check"/></svg>Registro de pagos, saldo y recibo</li>
           <li><svg><use href="#i-check"/></svg>Agenda con avisos y seguimiento</li>
@@ -432,8 +438,9 @@
       </div>
       <div class="price">
         <div class="big">Pro</div>
-        <p style="color:var(--muted);margin:10px 0 0">Una compra única en Google Play.</p>
+        <p style="color:var(--muted);margin:10px 0 0">Todas las funcionalidades con un único pago permanente en Google Play.</p>
         <ul>
+          <li><svg><use href="#i-check"/></svg>Cotizaciones ilimitadas en PDF con tu logo</li>
           <li><svg><use href="#i-check"/></svg>Firma del cliente en tu celular</li>
           <li><svg><use href="#i-check"/></svg>Extras, órdenes y entregas firmadas</li>
           <li><svg><use href="#i-check"/></svg>Notas de cobro para anticipos</li>
@@ -444,7 +451,7 @@
         </ul>
       </div>
     </div>
-    <p class="note">Al terminar los 14 días sigues con la versión gratis: no se te cobra nada automáticamente y nunca pierdes tu información.</p>
+    <p class="note">Al terminar los 14 días sigues con 3 cotizaciones gratis cada mes. No se te cobra nada automáticamente y nunca pierdes tu información. Si eliges Pro, un único pago desbloquea cotizaciones ilimitadas y todas las funcionalidades de forma permanente.</p>
     <div class="cta-center">
       <a class="play play-link" href="#precio">
         <svg><use href="#i-play"/></svg>
@@ -506,11 +513,11 @@
       <details><summary>¿Necesito internet para usarla?</summary>
         <p>No. Cotizaciones, cobros, agenda, PDF y firmas funcionan sin conexión. Solo necesitas internet para descargarla y para comprar Pro en Google Play.</p></details>
       <details><summary>¿Qué incluye la versión gratis y qué incluye Pro?</summary>
-        <p>Gratis: cotizaciones ilimitadas en PDF con tu logo, catálogo, calculadora de metros cuadrados, registro de pagos y saldos, agenda y respaldos. Pro agrega firmas del cliente, extras, órdenes y entregas, notas de cobro, costos y utilidad, paquetes por oficio, todas las calculadoras, empleados, reportes y documentos sin la marca de Cotizador.</p></details>
+        <p>Al instalar, pruebas Pro durante 14 días con cotizaciones ilimitadas y todas las funcionalidades. Después, gratis: 3 cotizaciones cada mes en PDF con tu logo, catálogo, calculadora de metros cuadrados, registro de pagos y saldos, agenda y respaldos. Pro desbloquea de forma permanente cotizaciones ilimitadas y todas las funcionalidades con un único pago: firmas del cliente, extras, órdenes y entregas, notas de cobro, costos y utilidad, paquetes por oficio, todas las calculadoras, empleados, reportes y documentos sin la marca de Cotizador.</p></details>
       <details><summary>¿Qué pasa cuando terminan los 14 días?</summary>
-        <p>Sigues usando la versión gratis. No se te cobra nada automáticamente y tu información nunca se bloquea: lo que hiciste con Pro lo sigues viendo.</p></details>
+        <p>Sigues usando la versión gratis con 3 cotizaciones cada mes. No se te cobra nada automáticamente y tu información nunca se bloquea: lo que hiciste con Pro lo sigues viendo. Para seguir creando cotizaciones ilimitadas y usar todas las funcionalidades, puedes desbloquear Pro con un único pago permanente.</p></details>
       <details><summary>¿Tiene anuncios o suscripción?</summary>
-        <p>No. La versión gratis no tiene anuncios y Pro es una compra única, no una mensualidad.</p></details>
+        <p>No hay anuncios ni mensualidades en ningún plan. Pro desbloquea cotizaciones ilimitadas y todas las funcionalidades con un único pago permanente.</p></details>
       <details><summary>¿Qué es el código de recuperación y dónde lo guardo?</summary>
         <p>Es una clave larga que la app te da al configurar tu negocio. Sirve para recuperar el acceso si olvidas tu PIN y para abrir tus copias de seguridad. Cópialo en papel y guárdalo fuera del celular: sin él no se puede recuperar tu información.</p></details>
       <details><summary>Olvidé mi PIN, ¿qué hago?</summary>
@@ -553,7 +560,7 @@
   <div class="wrap">
     <img src="logo.png" alt="Logo de Cotizador">
     <h2>Haz tu primera cotización hoy</h2>
-    <p class="lead" style="margin-bottom:0">Cotizaciones ilimitadas gratis y 14 días para probar todo Pro.</p>
+    <p class="lead" style="margin-bottom:0">Instala Cotizador y prueba Pro ilimitado durante 14 días. Después, 3 cotizaciones gratis cada mes. Para cotizar sin límites y usar todas las funcionalidades, desbloquea Pro con un único pago permanente. Sin anuncios ni mensualidades.</p>
     <a class="play play-link" href="#precio">
       <svg><use href="#i-play"/></svg>
       <span><small data-published="Disponible en">Muy pronto en</small><b>Google Play</b></span>
